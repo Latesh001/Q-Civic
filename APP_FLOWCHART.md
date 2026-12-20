@@ -1,6 +1,6 @@
 # Q-Civic — End-to-End Application Flowchart & Feature Assignment
 
-![Q-Civic End-to-End Flowchart](./APP_FLOWCHART.png)
+![Q-Civic End-to-End Flowchart](./Q-Civic%20Quantum%20Civic%20Resolution%20Flowchart.png)
 
 ---
 

@@ -1,0 +1,35 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pymongo>=4.10.0
+pydantic==2.10.6
+pydantic-settings==2.8.1
+PyJWT==2.10.1
+passlib[bcrypt]==1.7.4
+bcrypt==4.3.0
+python-multipart==0.0.20
+email-validator==2.2.0
+pillow==11.3.0
+ExifRead==3.5.1
+numpy==2.3.3
+pandas==2.3.2
+scipy==1.16.1
+scikit-learn==1.6.1
+PuLP==3.2.2
+qiskit==2.1.2
+qiskit-aer==0.17.1
+rustworkx==0.17.1
+paho-mqtt==2.1.0
+websockets==15.0.1
+httpx==0.28.1
+psycopg2-binary==2.9.10
+Faker==40.35.0
+pytest==8.3.4
+# Optional production/hardware dependencies (graceful fallback if absent):
+# tensorflow==2.20.0
+# opencv-python-headless==4.10.0.84
+# qiskit-optimization==0.6.1
+# qiskit-machine-learning==0.8.2
+# dwave-ocean-sdk==8.0.0
+# ortools==9.11.4210
+# geoalchemy2==0.15.2
+# boto3==1.35.90
